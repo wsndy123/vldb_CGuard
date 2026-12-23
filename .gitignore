@@ -1,0 +1,6 @@
+/.cguard-cache/
+/build/
+/out/
+/CGuard_POLY_update_results.csv
+/.vs/
+/CMakeUserPresets.json
